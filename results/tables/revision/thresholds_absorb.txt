@@ -1,0 +1,15 @@
+=== absorb, final checkpoint ===
+Crossing of the median at 0.9; 91 cells, sigma in (0.1, 0.2, 0.4), same cells for both models.
+
+KAN: pooled N/P = 4.29 (95% bootstrap over functions 3.71-6.51); median of per-function crossings 6.33
+   per function: damped_sine 3.66, exp_sin_sq 7.02, feyn_I_18_4 8.51, feyn_I_6_2 6.33, j0_bessel 3.56, product 3.82, radial 6.96
+MLP: pooled N/P = 1.32 (95% bootstrap over functions 0.78-2.02); median of per-function crossings 1.28
+   per function: damped_sine 0.78, exp_sin_sq 1.15, feyn_I_18_4 2.63, feyn_I_6_2 1.28, j0_bessel 0.91, product 2.52, radial 1.87
+
+=== absorb, early checkpoint ===
+Crossing of the median at 0.9; 91 cells, sigma in (0.1, 0.2, 0.4), same cells for both models.
+
+KAN: pooled N/P = 2.46 (95% bootstrap over functions 2.09-3.64); median of per-function crossings 3.04
+   per function: damped_sine 1.99, exp_sin_sq 5.54, feyn_I_18_4 4.02, feyn_I_6_2 2.31, j0_bessel 1.73, product 3.04, radial 3.28
+MLP: pooled N/P = 0.50 (95% bootstrap over functions 0.50-0.96); median of per-function crossings 0.91
+   per function: damped_sine 0.78, exp_sin_sq 0.91, feyn_I_18_4 0.50, feyn_I_6_2 1.00, j0_bessel 0.91, product 1.67, radial 1.24

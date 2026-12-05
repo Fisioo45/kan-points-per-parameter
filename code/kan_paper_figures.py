@@ -138,7 +138,7 @@ def fig_absorption(c, out):
         ax.set_ylim(-0.05, 1.35)
         ax.set_xlabel("Training points per spline parameter, $N/P$")
         ax.set_title(title, fontsize=10, loc="left")
-    axes[0].set_ylabel("Noise absorbed\n(train RMSE / noise level)")
+    axes[0].set_ylabel("Noise absorption $A$\n(train RMSE / noise level)")
     axes[0].legend(frameon=False, loc="upper left")
     fig.tight_layout()
     for ext in ["pdf", "png"]:
@@ -180,7 +180,7 @@ def fig_grid_vs_width(c, out):
     ax.axhline(1, color="k", lw=0.7, ls=":")
     ax.set_xscale("log")
     ax.set_xlabel("Training points per spline parameter, $N/P$")
-    ax.set_ylabel("Noise absorbed")
+    ax.set_ylabel("Noise absorption $A$")
     ax.legend(frameon=False, fontsize=8, loc="lower right")
     fig.tight_layout()
     for ext in ["pdf", "png"]:
